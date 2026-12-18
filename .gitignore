@@ -10,3 +10,7 @@ Thumbs.db
 # Editor
 .vscode/
 *.swp
+
+# Local-only production/working material — never published or committed.
+# The web-ready demo video lives (committed) in media/ instead.
+/training/
