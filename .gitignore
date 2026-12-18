@@ -14,3 +14,6 @@ Thumbs.db
 # Local-only production/working material — never published or committed.
 # The web-ready demo video lives (committed) in media/ instead.
 /training/
+
+# Local package drop zone (zips to unpack, not part of the site)
+/temp/
