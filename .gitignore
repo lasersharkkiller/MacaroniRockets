@@ -1,6 +1,7 @@
-# Videos are tracked via Git LFS — do not add raw mp4s outside learn/videos/
-# Uncomment below if you ever switch to YouTube embeds and want to exclude videos entirely:
-# learn/videos/
+# Web videos are committed directly under media/. GitHub Pages does NOT serve
+# Git LFS files (they become broken pointer files), so LFS is not used here.
+# Keep committed videos small; host large/raw footage off-repo (e.g. YouTube)
+# and embed it instead of committing it.
 
 # OS
 .DS_Store
