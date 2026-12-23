@@ -36,7 +36,7 @@
 <header class="site-header">
   <a class="brand" href="./" aria-label="Macaroni Rockets home"><img src="assets/img/logo.png" alt="Macaroni Rockets logo" width="44" height="44"><span>Macaroni Rockets</span></a>
   <nav aria-label="Primary">
-    <a href="#nextgen-edr">NextGen EDR</a><a href="#demo">Demo</a><a href="#forensics">Forensics</a><a href="#reports">Threat Research</a><a href="#elastic-potato">Elastic Potato</a><a href="#hardening">Hardening</a><a href="#nsrl">NextGen NSRL</a><a href="#mission">Mission</a>
+    <a href="#nextgen-edr">NextGen EDR</a><a href="#demo">Demo</a><a href="#forensics">Forensics</a><a href="#reports">Threat Research</a><a href="#elastic-potato">Elastic Potato</a><a href="#hardening">Hardening</a><a href="#nsrl">NextGen NSRL</a><a href="#mission">Mission</a><a href="#contact">Contact</a>
     <a class="btn btn-ghost" href="https://github.com/lasersharkkiller/MacaroniRocketsNextGenEDR" target="_blank" rel="noopener">GitHub</a>
   </nav>
 </header>
@@ -47,7 +47,7 @@
     <h1>Macaroni Rockets</h1>
     <p class="lede">Open source cybersecurity intelligence, threat research, defensive tooling, and training.</p>
     <ul class="pills" aria-label="Focus areas"><li>NextGen EDR — Beta</li><li>Threat Intelligence</li><li>MITRE ATT&amp;CK</li><li>EDR Analysis</li><li>Open Source</li></ul>
-    <div class="hero-cta"><a class="btn" href="https://github.com/lasersharkkiller/MacaroniRocketsNextGenEDR/releases/latest" target="_blank" rel="noopener">&darr; Download EDR</a><a class="btn" href="https://github.com/lasersharkkiller/MacaroniRocketsMemoryForensics/releases/latest" target="_blank" rel="noopener">&darr; Download Memory Forensics</a><a class="btn btn-ghost" href="#nextgen-edr">Explore NextGen EDR</a><a class="btn btn-ghost" href="#reports">Live Threat Research</a></div>
+    <div class="hero-cta"><a class="btn" href="https://github.com/lasersharkkiller/MacaroniRocketsNextGenEDR/releases/latest" target="_blank" rel="noopener">&darr; Download EDR from GitHub</a><a class="btn" href="https://github.com/lasersharkkiller/MacaroniRocketsMemoryForensics/releases/latest" target="_blank" rel="noopener">&darr; Download Memory Forensics</a><a class="btn" href="https://github.com/lasersharkkiller/elasticPotato" target="_blank" rel="noopener">&#9733; Elastic Potato on GitHub</a><a class="btn btn-ghost" href="#nextgen-edr">Explore NextGen EDR</a><a class="btn btn-ghost" href="#reports">Live Threat Research</a></div>
   </div>
   <div class="console" role="img" aria-label="Animated NextGen EDR scanning console with blinking status lights and scan rows">
     <div class="console-head"><span class="lights"><i></i><i></i><i></i></span><span>NextGen EDR // live scan</span><span class="status">● SCANNING</span></div>
@@ -60,18 +60,26 @@
   </div>
 </section>
 
-<section id="nextgen-edr" class="section">
+<section id="nextgen-edr" class="section has-watermark"><img class="mascot-watermark wm-right" src="assets/img/mac-watermark.png" alt="" aria-hidden="true">
   <p class="eyebrow">// Flagship Product</p><h2>NextGen EDR</h2>
   <p class="intro">A next-generation endpoint detection &amp; response platform for <strong>Windows and Linux</strong> — pairing kernel-grade telemetry and hypervisor-assisted memory integrity with AMSI/ETW behavioral detection, on-box YARA, memory-injection hunting, boot-chain / bootkit integrity, and built-in CIS/NIST/CMMC compliance. Binaries are <strong>EV code-signed</strong>; the platform is currently in <strong>beta</strong>.</p>
-  <div class="grid"><article class="card"><h3>AMSI Provider</h3><p>Scans PowerShell, WSH, .NET, and Office-macro content in real time through the Antimalware Scan Interface — with self-integrity checks that detect tampering of its own hooks, COM vtable, and keyword tables.</p><p class="tag">AmsiProvider · anti-tamper self-check</p></article>
+  <div class="download-box">
+    <a class="btn btn-download" href="downloads/MacaroniRocketsEDR-v1.5.0-pilot.zip" download>Download for Windows — Free</a>
+    <p class="download-meta">v1.5.0 pilot · 3.9 MB · Windows 10 / 11 / Server (64-bit) · no account, no payment</p>
+    <p class="download-steps">Unzip, right-click <strong>Install.bat</strong>, choose <strong>Run as administrator</strong> — installed in about 2 minutes. Signed agent + Microsoft attestation-signed driver in one package; runs alongside Microsoft Defender.</p>
+  </div>
+  <div class="grid"><h3 class="group-head">Windows — Behavioral Detection <span class="status-tag">Available · Beta</span></h3>
+<article class="card"><h3>AMSI Provider</h3><p>Scans PowerShell, WSH, .NET, and Office-macro content in real time through the Antimalware Scan Interface — with self-integrity checks that detect tampering of its own hooks, COM vtable, and keyword tables.</p><p class="tag">AmsiProvider · anti-tamper self-check</p></article>
 <article class="card"><h3>ETW Behavioral Engine</h3><p>Consumes .NET runtime, AMSI, Security-Mitigations (ACG/CIG/CFG/CET), and Win32k providers plus PowerShell script-block logging — with a pipeline-integrity watchdog that catches BYOVD/exploit attempts to blind ETW telemetry.</p><p class="tag">ETW consumers · TracingFlags watchdog</p></article>
 <article class="card"><h3>Memory Injection Scanner</h3><p>Hunts process hollowing, module stomping, and process ghosting / doppelgänging by cross-checking in-memory images against their backing files and first-page hashes.</p><p class="tag">hollowing · stomping · ghosting</p></article>
 <article class="card"><h3>Boot-Chain Integrity</h3><p>Raw-disk MBR/VBR drift, hidden-partition, small-driver-swap, and EFI-variable checks that catch TDL4-class bootkits — Rovnix, Olmasco, Cidox, Mayachok, Necurs, Carberp — via on-disk YARA.</p><p class="tag">raw-disk scan · bootkit YARA</p></article>
 <article class="card"><h3>YARA, CVE &amp; Compliance</h3><p>On-box file and in-memory YARA scanning, installed-product CVE matching, and a built-in compliance engine scoring hosts against CIS Benchmarks, NIST 800-53/171, and CMMC 2.0 with optional auto-hardening.</p><p class="tag">file + memory YARA · CVE · CIS/NIST/CMMC</p></article>
 <article class="card"><h3>TPM Attestation &amp; Forensics</h3><p>TPM 2.0 PCR reads with an NCrypt-signed quote for boot-chain attestation, plus automatic forensic capture — modules, handles, network, and minidump — on every Critical detection.</p><p class="tag">TPM attestation · forensic capture</p></article>
+<h3 class="group-head">Windows — Kernel &amp; Hypervisor <span class="status-tag status-pending">Driver attested · Hypervisor &amp; ELAM not yet shipped</span></h3>
 <article class="card"><h3>Kernel Callback Driver</h3><p>Process, thread, and image-load notifications; object-callback handle protection; registry and file-system minifilter; WFP network filtering; and kernel-enforced anti-tamper of the agent's own processes.</p><p class="tag">minifilter · Ps/Ob/Cm callbacks · WFP</p></article>
 <article class="card"><h3>Thin Hypervisor</h3><p>An Intel VT-x / EPT hypervisor that monitors memory integrity below the kernel — surfacing stealth modifications and EPT-hidden hooks that a kernel driver alone can miss.</p><p class="tag">VT-x · EPT memory monitoring</p></article>
 <article class="card"><h3>ELAM Boot Protection</h3><p>An early-launch anti-malware driver that classifies every boot-start driver before it initializes — LOLDriver / BYOVD hash blocklists, re-sign-resistant Authenticode checks, and DriverLoadPolicy tamper detection.</p><p class="tag">boot-driver classification · roadmap</p></article>
+<h3 class="group-head">Linux — Runtime Detection</h3>
 <article class="card"><h3>eBPF Runtime Agent</h3><p>A Tetragon / eBPF-based agent for runtime detection on Linux — process, network, and file telemetry with rootkit and bootkit hunting, validated end-to-end against live BPFDoor detonations.</p><p class="tag">Tetragon · cBPF / eBPF detection</p></article>
 <article class="card"><h3>Bootkit &amp; TPM Integrity</h3><p>Per-partition VBR hashing, raw-disk bootkit YARA, EFI / bootloader monitoring, and TPM 2.0 PCR drift detection across reboots — forwarding signals to an Elastic SIEM.</p><p class="tag">PCR drift · raw-disk scan · Elastic forwarding</p></article></div>
 </section>
@@ -97,7 +105,7 @@
   </div>
 </section>
 
-<section id="reports" class="section">
+<section id="reports" class="section has-watermark"><img class="mascot-watermark wm-left" src="assets/img/monty-watermark.png" alt="" aria-hidden="true">
   <p class="eyebrow">// Intelligence Reports</p><h2>Live Threat Research</h2>
   <p class="intro">Interactive dashboards and matrices generated from open source intelligence feeds, MITRE ATT&amp;CK mappings, and real-world malware analysis. All data and tooling is freely available through our <a href="https://github.com/lasersharkkiller/elasticPotato" target="_blank" rel="noopener">Elastic Potato</a> project.</p>
   <div class="radar-panel">
@@ -163,18 +171,59 @@
     <article class="card"><p class="icon" aria-hidden="true">🔒</p><h3>Defender Advantage</h3><p>By understanding attacker tooling at the API level and mapping EDR coverage gaps, we help defenders stay ahead. Transparency about what is and isn't covered is the first step to closing those gaps.</p></article>
   </div>
 </section>
+
+<section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+  <div class="contact-layout">
+    <div class="contact-copy">
+      <p class="eyebrow">// We Want to Hear From You</p>
+      <h2 id="contact-heading">Want to connect with us? <span class="panda" aria-hidden="true">🐼</span></h2>
+      <p class="intro">Questions, feedback, a pilot idea, or a collaboration in mind — send us a note. We are a small team, and every message is read by a real person.</p>
+    </div>
+    <form id="contact-form" class="contact-form" action="https://formspree.io/f/mjyrplby" method="POST">
+      <!-- Formspree form "Macaroni Rockets Contact" (mjyrplby). -->
+      <input type="hidden" name="subject" value="Macaroni Rockets website — new message">
+      <p class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+      <div class="field">
+        <label for="contact-name">Your name <span class="optional">(optional)</span></label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="How should we call you?">
+      </div>
+      <div class="field">
+        <label for="contact-email">Your email <span class="optional">(optional — only if you would like a reply)</span></label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+      </div>
+      <div class="field">
+        <label for="contact-topic">What is this about? <span class="optional">(optional)</span></label>
+        <select id="contact-topic" name="topic">
+          <option value="General feedback" selected>General feedback</option>
+          <option value="Question about the tool">Question about the tool</option>
+          <option value="Pilot — try it with our organization">Pilot — try it with our organization</option>
+          <option value="Partnership or collaboration">Partnership or collaboration</option>
+          <option value="Press">Press</option>
+          <option value="Something else">Something else</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="contact-message">Your message</label>
+        <textarea id="contact-message" name="message" rows="5" required placeholder="Tell us what is on your mind…"></textarea>
+      </div>
+      <button class="btn contact-submit" type="submit">Send message</button>
+      <p id="contact-status" class="contact-status" role="status" aria-live="polite"></p>
+      <p class="privacy-note">We only use what you share here to read and reply to your message — no marketing list. Please do not send passwords, private keys, or sensitive logs through this form.</p>
+    </form>
+  </div>
+</section>
 </main>
 <footer>
   <p><strong>Macaroni Rockets LLC</strong> — Open source cybersecurity intelligence, threat research, defensive tooling, and training.</p>
   <nav aria-label="Footer">
-    <a href="#nextgen-edr">NextGen EDR</a><a href="#reports">Threat Research</a>
+    <a href="#nextgen-edr">NextGen EDR</a><a href="#reports">Threat Research</a><a href="#contact">Contact</a>
     <a href="https://github.com/lasersharkkiller/MacaroniRocketsNextGenEDR" target="_blank" rel="noopener">NextGen EDR on GitHub</a>
     <a href="https://github.com/lasersharkkiller/MacaroniRocketsMemoryForensics" target="_blank" rel="noopener">Memory Forensics on GitHub</a>
     <a href="https://github.com/lasersharkkiller/elasticPotato" target="_blank" rel="noopener">Elastic Potato</a>
     <a href="https://github.com/lasersharkkiller/hardPotato" target="_blank" rel="noopener">Hardening &amp; Compliance</a>
     <a href="https://github.com/lasersharkkiller/statisticalDifferentialPotato" target="_blank" rel="noopener">NextGen NSRL</a>
-    <a href="https://www.linkedin.com/company/macaroni-rockets/" target="_blank" rel="noopener">Macaroni Rockets on LinkedIn</a>
-    <a href="https://www.instagram.com/macaronirockets/" target="_blank" rel="noopener">Macaroni Rockets on Instagram</a>
+    <a class="social-icon" href="https://www.linkedin.com/company/macaroni-rockets/" target="_blank" rel="noopener" aria-label="Macaroni Rockets on LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.03-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg></a>
+    <a class="social-icon" href="https://www.instagram.com/macaronirockets/" target="_blank" rel="noopener" aria-label="Macaroni Rockets on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg></a>
   </nav>
 </footer>
 <script src="assets/js/main.js" defer></script>
