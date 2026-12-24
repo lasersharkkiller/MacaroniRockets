@@ -101,3 +101,6 @@ footer .social-icon:hover{opacity:.75}
 .grid>.group-head:first-child{margin-top:0}
 .status-tag{font-family:"JetBrains Mono",monospace;font-size:.74rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
 .status-tag.status-pending{color:#fbbf24}
+
+/* Clip the hero logo watermark so it cannot cause sideways scrolling (clip keeps the sticky header working) */
+html,body{overflow-x:clip}

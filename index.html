@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261223">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261223b">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","name":"Macaroni Rockets","legalName":"Macaroni Rockets LLC","url":"https://macaronirockets.com/","logo":"https://macaronirockets.com/assets/img/logo.png","description":"Open source cybersecurity intelligence, threat research, defensive tooling, and training. Free NextGen EDR for Windows and Linux.","foundingDate":"2026","address":{"@type":"PostalAddress","addressLocality":"Atlanta","addressRegion":"GA","addressCountry":"US"},"sameAs":["https://www.linkedin.com/company/macaroni-rockets/","https://www.instagram.com/macaronirockets/","https://github.com/lasersharkkiller/MacaroniRocketsNextGenEDR"]},
@@ -69,7 +69,7 @@
     <p class="download-steps">Unzip, right-click <strong>Install.bat</strong>, choose <strong>Run as administrator</strong> — installed in about 2 minutes. Signed agent + Microsoft attestation-signed driver in one package; runs alongside Microsoft Defender.</p>
   </div>
   <div class="grid"><h3 class="group-head">Windows — Behavioral Detection <span class="status-tag">Available · Beta</span></h3>
-<article class="card"><h3>AMSI Provider</h3><p>Scans PowerShell, WSH, .NET, and Office-macro content in real time through the Antimalware Scan Interface — with self-integrity checks that detect tampering of its own hooks, COM vtable, and keyword tables.</p><p class="tag">AmsiProvider · anti-tamper self-check</p></article>
+<article class="card"><h3>AMSI Provider <span class="status-tag status-pending">Coming in 1.5.1</span></h3><p>Scans PowerShell, WSH, .NET, and Office-macro content in real time through the Antimalware Scan Interface — with self-integrity checks that detect tampering of its own hooks, COM vtable, and keyword tables.</p><p class="tag">AmsiProvider · anti-tamper self-check</p></article>
 <article class="card"><h3>ETW Behavioral Engine</h3><p>Consumes .NET runtime, AMSI, Security-Mitigations (ACG/CIG/CFG/CET), and Win32k providers plus PowerShell script-block logging — with a pipeline-integrity watchdog that catches BYOVD/exploit attempts to blind ETW telemetry.</p><p class="tag">ETW consumers · TracingFlags watchdog</p></article>
 <article class="card"><h3>Memory Injection Scanner</h3><p>Hunts process hollowing, module stomping, and process ghosting / doppelgänging by cross-checking in-memory images against their backing files and first-page hashes.</p><p class="tag">hollowing · stomping · ghosting</p></article>
 <article class="card"><h3>Boot-Chain Integrity</h3><p>Raw-disk MBR/VBR drift, hidden-partition, small-driver-swap, and EFI-variable checks that catch TDL4-class bootkits — Rovnix, Olmasco, Cidox, Mayachok, Necurs, Carberp — via on-disk YARA.</p><p class="tag">raw-disk scan · bootkit YARA</p></article>
