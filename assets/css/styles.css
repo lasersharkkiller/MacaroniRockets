@@ -104,3 +104,8 @@ footer .social-icon:hover{opacity:.75}
 
 /* Clip the hero logo watermark so it cannot cause sideways scrolling (clip keeps the sticky header working) */
 html,body{overflow-x:clip}
+
+/* Dec 28, 2026 update: program memberships in the footer */
+footer .programs{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1.2rem}
+footer .programs img{height:56px;width:auto;display:block}
+footer .programs p{margin:0;font-size:.9rem}
