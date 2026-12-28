@@ -116,3 +116,11 @@ footer .programs p{margin:0;font-size:.9rem}
 @media(max-width:1240px){.site-header nav{flex-wrap:wrap}}
 @media(max-width:900px){.site-header nav{gap:.75rem;font-size:.94rem}}
 @media(max-width:380px){.brand-row{gap:.3rem}.partner-badge{height:50px}}
+
+/* Dec 28, 2026 v2 merged update: Monty fix, growing strip, footer legal line */
+.mascot-watermark.wm-monty{top:1rem;right:-6px;left:auto;width:min(300px,38vw);opacity:.17;z-index:2}
+.growing-strip{border-top:1px solid var(--line);padding:1.6rem .2rem .2rem;margin:0 0 2.6rem;text-align:center}
+.growing-eyebrow{margin:0 0 .45rem;font-size:.8rem}
+.growing-line{margin:0 auto;font-size:.93rem;line-height:1.65;color:var(--muted);max-width:46rem}
+.growing-line strong{color:var(--text);font-weight:600}
+footer .legal-note{margin-top:1.4rem;font-size:.72rem;line-height:1.5;opacity:.75}
