@@ -127,3 +127,7 @@ footer .legal-note{margin-top:1.4rem;font-size:.72rem;line-height:1.5;opacity:.7
 
 /* Dec 29, 2026: official green K (unmodified) on the Kickstarter button */
 .btn-kick .kick-logo{display:inline-block;height:1.35em;width:auto;margin-right:.6rem;vertical-align:-.3em}
+
+/* Dec 29, 2026: NVIDIA Inception Program Partner badge (artwork unmodified). Its NVIDIA lockup fills about half of the image height, so 86px keeps the lockup the size the 56px badge had */
+.partner-badge{height:86px}
+@media(max-width:380px){.partner-badge{height:77px}}
