@@ -124,3 +124,7 @@ footer .programs p{margin:0;font-size:.9rem}
 .growing-line{margin:0 auto;font-size:.93rem;line-height:1.65;color:var(--muted);max-width:46rem}
 .growing-line strong{color:var(--text);font-weight:600}
 footer .legal-note{margin-top:1.4rem;font-size:.72rem;line-height:1.5;opacity:.75}
+
+/* Dec 29, 2026: Kickstarter button, white so the official green K (unmodified) reads clearly */
+.btn-kick{background:#fff}
+.btn-kick .kick-logo{display:inline-block;height:1.35em;width:auto;margin-right:.6rem;vertical-align:-.3em}
